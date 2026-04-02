@@ -1,0 +1,100 @@
+/* Mengatur seluruh body halaman */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar yang selalu berada di atas */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #d6aa18;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-family: 'Poppins', cursive;
+    font-size: 28px;
+    font-weight: bold;
+    color: #f4f4f4;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Elemen hero dengan background gambar */
+.hero {
+    height: 90vh; /* Memastikan elemen hero memanjang penuh */
+    weight: 90vh;
+    background: url("../img/logo.jpg") center/cover no-repeat;
+    position: relative; /* Agar pseudo-element ::before bisa berfungsi */
+}
+
+/* Menambahkan efek blur pada background */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.5); /* Latar belakang dengan transparansi */
+    backdrop-filter: blur(10px); /* Efek blur pada latar belakang */
+    z-index: -1; /* Memastikan elemen berada di belakang konten */
+}
+
+.overlay {
+    height: 100%;
+    background: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #f4f4f4;
+    text-align: center;
+}
+
+.overlay a {
+    margin-top: 10px;
+    padding: 15px 30px;
+    background: #c5a95d;
+    color: aliceblue;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+h1 {
+    font-family: 'Dancing Script', sans-serif;
+    font-size: 30px;
+    font-weight: 0px;
+    margin-top: 0px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #45a049;
+}
